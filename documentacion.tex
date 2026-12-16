@@ -23,3 +23,24 @@ y se configuró el archivo \texttt{\_config.yml}.
 Se estableció una estructura personalizada
 para desarrollar la interfaz de AGROCONECTA,
 sin depender de una plantilla prediseñada.
+\subsection{Compatibilidad de dependencias con Ruby 3.4}
+
+Durante la verificación de Jekyll se identificó un error relacionado
+con la carga de la biblioteca \texttt{bigdecimal}. La versión de
+Ruby utilizada corresponde a la serie 3.4, en la cual esta biblioteca
+ya no se distribuye como una gema predeterminada.
+
+Para solucionar el inconveniente, se incorporó explícitamente
+\texttt{bigdecimal} al archivo \texttt{Gemfile}, permitiendo que
+Bundler gestione su instalación dentro del entorno local del proyecto.
+
+\subsection{Compatibilidad de dependencias con Ruby 3.4}
+
+Durante la verificación de Jekyll se identificó un error relacionado
+con la carga de la biblioteca \texttt{bigdecimal}. La versión de
+Ruby utilizada corresponde a la serie 3.4, en la cual esta biblioteca
+ya no se distribuye como una gema predeterminada.
+
+Para solucionar el inconveniente, se incorporó explícitamente
+\texttt{bigdecimal} al archivo \texttt{Gemfile}, permitiendo que
+Bundler gestione su instalación dentro del entorno local del proyecto.
